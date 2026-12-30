@@ -1,0 +1,34 @@
+# claude-editorial-illustration
+
+一个面向 AI 编程与设计助手的 **Skill**，用于创作 Anthropic / Claude 风格的极简人文手绘编辑插画（剪纸感实色块 + 零描边变宽闭合轮廓墨线 + 单动词视觉双关），并附带 macOS 原生 Swift 位图转双层 SVG 脚本与笔宽诊断工具。
+
+> **版权与参考说明**：本仓库不包含任何 Anthropic / Claude 官方插画图片或 SVG 源文件。所有官方风格研究案例均在 [`references/composition-examples.md`](references/composition-examples.md) 中以**公开网页链接**方式标注出处，供你自行打开官方页面对照学习。
+
+## 目录结构
+
+```text
+.
+├── SKILL.md                          # 核心设计语法、构思规则、配色表与主笔验收流程
+├── references/
+│   └── composition-examples.md       # 官方公开页面参考索引、原创推演、中英文生图提示词与工具命令
+└── scripts/
+    ├── vectorize_anthropic.swift     # macOS Swift：纯色底手绘稿 → 1000×1000 双层闭合轮廓 SVG
+    └── edt_audit.swift               # macOS Swift：2D 欧氏距离变换（EDT）笔宽与面积比诊断
+```
+
+## 安装方式
+
+将本仓库克隆或复制到你所用助手的 Skills 目录即可自动发现：
+
+- **Codex / Claude Code / 通用 Agent Skills**：复制到 `~/.claude/skills/claude-editorial-illustration/` 或项目 `.claude/skills/claude-editorial-illustration/`
+- **Antigravity**：复制到 `~/.gemini/config/skills/claude-editorial-illustration/`
+- **Cursor**：将 `SKILL.md` 作为项目 Rule / Skill 引入
+
+## 配合工作区主题包使用
+
+如果你同时在使用配套的 Obsidian / T3 Code / Antigravity 暖纸主题包（`paper-and-ink-workspace`），安装本 Skill 后可以直接让你的 AI 助手按照你自己的书单和课程主题，生成风格统一的书架封面 SVG 或页面头图。
+
+## 依赖说明（可选工具脚本）
+
+- 仅使用 `SKILL.md` 做构思与纯代码 SVG 绘制：**零依赖，跨平台可用**。
+- 使用 `scripts/` 下的矢量化与笔宽检测脚本：需 **macOS**（Swift / AppKit / Quick Look `qlmanage`）与 Python 3。
