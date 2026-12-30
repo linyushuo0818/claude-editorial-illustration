@@ -4,6 +4,14 @@
 
 > **版权与参考说明**：本仓库不包含任何 Anthropic / Claude 官方插画图片或 SVG 源文件。所有官方风格研究案例均在 [`references/composition-examples.md`](references/composition-examples.md) 中以**公开网页链接**方式标注出处，供你自行打开官方页面对照学习。
 
+## 原创成图示例
+
+以下全部为使用本 Skill 与配套脚本生成的原创作品（不含任何 Anthropic / Claude 官方原图），原始 SVG 均收录在 `examples/` 目录：
+
+![Original Showcase 10](examples/showcase-10.png)
+
+![Original Pure-Code 5](examples/pure-code-5.png)
+
 ## 目录结构
 
 ```text
@@ -11,6 +19,7 @@
 ├── SKILL.md                          # 核心设计语法、构思规则、配色表与主笔验收流程
 ├── references/
 │   └── composition-examples.md       # 官方公开页面参考索引、原创推演、中英文生图提示词与工具命令
+├── examples/                         # 15 枚原创示例 SVG 与展示图板（无官方图）
 └── scripts/
     ├── vectorize_anthropic.swift     # macOS Swift：纯色底手绘稿 → 1000×1000 双层闭合轮廓 SVG
     └── edt_audit.swift               # macOS Swift：2D 欧氏距离变换（EDT）笔宽与面积比诊断
