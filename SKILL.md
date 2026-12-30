@@ -19,7 +19,7 @@ description: 为文章、产品卡片、空状态和概念图标创作或修订 
 例如「找回上次读到的位置」若重在继续阅读，让书签从两页的中缝露出。
 若重在检索原句，让镜片圈住一行短线，省去书签。动词决定哪一笔不可删除。
 
-首次构思或风格不稳定时，可先浏览[案例与官方公开页面索引](references/composition-examples.md)中的 Anthropic / Claude 官方公开页面链接自行观察（本仓库不直接附带官方原图）。
+首次构思或风格不稳定时，可先浏览[精选案例](references/composition-examples.md)与[完整官方公开来源总索引（覆盖 562 份官方 SVG 来源页）](references/official-sources-index.md)中的公开链接自行观察（仓库不直接打包官方原图）。
 按用途和画面密度选相近的作品，观察关系后另起轮廓。不要描摹、拼接或变形官方路径。
 需要更多构思示例、页面来源或生成提示时读[案例与操作说明](references/composition-examples.md)。
 

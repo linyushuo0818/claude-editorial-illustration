@@ -1,8 +1,10 @@
 # claude-editorial-illustration
 
+> **先说一句**：这份 README 都是我让 AI 写的，我一眼都没看，直接把整个仓库丢给你自己的 AI 让它用就行。个人建议用 **6.3 Astra**（思考程度随便，反正别用 Sol）。
+
 一个面向 AI 编程与设计助手的 **Skill**，用于创作 Anthropic / Claude 风格的极简人文手绘编辑插画（剪纸感实色块 + 零描边变宽闭合轮廓墨线 + 单动词视觉双关），并附带 macOS 原生 Swift 位图转双层 SVG 脚本与笔宽诊断工具。
 
-> **版权与参考说明**：本仓库不包含任何 Anthropic / Claude 官方插画图片或 SVG 源文件。所有官方风格研究案例均在 [`references/composition-examples.md`](references/composition-examples.md) 中以**公开网页链接**方式标注出处，供你自行打开官方页面对照学习。
+> **为什么没放官方原图**：怕被 Anthropic 发律师函 / DMCA 搞我（懂的都懂），所以不直接打包分发任何官方 SVG/PNG 原图，只放了我自己画的原创示例，并把 **562 份官方 SVG 对应的公开网页来源链接**全部整理在了 [`references/official-sources-index.md`](references/official-sources-index.md) 和 [`references/composition-examples.md`](references/composition-examples.md) 里，让你的 AI 顺着公开链接自己看、自己学就行。
 
 ## 原创成图示例
 
@@ -18,7 +20,8 @@
 .
 ├── SKILL.md                          # 核心设计语法、构思规则、配色表与主笔验收流程
 ├── references/
-│   └── composition-examples.md       # 官方公开页面参考索引、原创推演、中英文生图提示词与工具命令
+│   ├── composition-examples.md       # 核心构图案例笔记、原创推演、中英文生图提示词与工具命令
+    └── official-sources-index.md     # 完整官方公开来源总索引（覆盖 562 份官方 SVG 来源页与目视归类）
 ├── examples/                         # 15 枚原创示例 SVG 与展示图板（无官方图）
 └── scripts/
     ├── vectorize_anthropic.swift     # macOS Swift：纯色底手绘稿 → 1000×1000 双层闭合轮廓 SVG
