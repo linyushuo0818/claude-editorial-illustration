@@ -8,9 +8,11 @@
 
 ## 原创示例（帖子同款）
 
-以下全部为本人项目中的原创插画（不含任何 Anthropic / Claude 官方原图），原始 SVG 均收录在 `examples/svg/` 目录：
+以下全部为本人项目中的原创插画（不含任何 Anthropic / Claude 官方原图），10 枚 Obsidian 原始 SVG 均收录在 `examples/svg/` 目录：
 
 ![Obsidian Study & Reading Room Icons](examples/workspace-icons-preview.png)
+
+![T3 Code Paper & Ink Icons — Light & Dark](examples/t3-icons-preview.png)
 
 | Paper Garden — Daylight | Paper Garden — Midnight |
 | :---: | :---: |
