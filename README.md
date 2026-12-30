@@ -6,23 +6,25 @@
 
 > **为什么没放官方原图**：怕被 Anthropic 发律师函 / DMCA 搞我（懂的都懂），所以不直接打包分发任何官方 SVG/PNG 原图，只放了我自己画的原创示例，并把 **562 份官方 SVG 对应的公开网页来源链接**全部整理在了 [`references/official-sources-index.md`](references/official-sources-index.md) 和 [`references/composition-examples.md`](references/composition-examples.md) 里，让你的 AI 顺着公开链接自己看、自己学就行。
 
-## 原创成图示例
+## 原创示例（帖子同款）
 
-以下全部为使用本 Skill 与配套脚本生成的原创作品（不含任何 Anthropic / Claude 官方原图），原始 SVG 均收录在 `examples/` 目录：
+以下全部为本人项目中的原创插画（不含任何 Anthropic / Claude 官方原图），原始 SVG 均收录在 `examples/svg/` 目录：
 
-![Original Showcase 10](examples/showcase-10.png)
+![Obsidian Study & Reading Room Icons](examples/workspace-icons-preview.png)
 
-![Original Pure-Code 5](examples/pure-code-5.png)
+| Paper Garden — Daylight | Paper Garden — Midnight |
+| :---: | :---: |
+| ![Paper Garden Light](examples/paper-garden-light.png) | ![Paper Garden Dark](examples/paper-garden-dark.png) |
 
 ## 目录结构
 
 ```text
 .
 ├── SKILL.md                          # 核心设计语法、构思规则、配色表与主笔验收流程
+├── examples/                         # 帖子同款原创插画预览与 10 枚原始 SVG
 ├── references/
 │   ├── composition-examples.md       # 核心构图案例笔记、原创推演、中英文生图提示词与工具命令
-    └── official-sources-index.md     # 完整官方公开来源总索引（覆盖 562 份官方 SVG 来源页与目视归类）
-├── examples/                         # 15 枚原创示例 SVG 与展示图板（无官方图）
+│   └── official-sources-index.md     # 完整官方公开来源总索引（覆盖 562 份官方 SVG 来源页与目视归类）
 └── scripts/
     ├── vectorize_anthropic.swift     # macOS Swift：纯色底手绘稿 → 1000×1000 双层闭合轮廓 SVG
     └── edt_audit.swift               # macOS Swift：2D 欧氏距离变换（EDT）笔宽与面积比诊断
@@ -38,7 +40,7 @@
 
 ## 配合工作区主题包使用
 
-如果你同时在使用配套的 Obsidian / T3 Code / Antigravity 暖纸主题包（`paper-and-ink-workspace`），安装本 Skill 后可以直接让你的 AI 助手按照你自己的书单和课程主题，生成风格统一的书架封面 SVG 或页面头图。
+如果你同时在使用配套的 Obsidian / T3 Code / Antigravity 暖纸主题包（[`paper-and-ink-workspace`](https://github.com/linyushuo0818/paper-and-ink-workspace)），安装本 Skill 后可以直接让你的 AI 助手按照你自己的书单和课程主题，生成风格统一的书架封面 SVG 或页面头图。
 
 ## 依赖说明（可选工具脚本）
 
